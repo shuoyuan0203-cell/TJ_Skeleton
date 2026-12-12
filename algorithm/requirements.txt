@@ -1,0 +1,5 @@
+# Python 3.12.4
+numpy==2.2.6
+scipy==1.14.0
+scikit-image==0.24.0
+opencv-contrib-python==4.10.0.84
