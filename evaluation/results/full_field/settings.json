@@ -1,0 +1,18 @@
+{
+  "python": "3.12.4",
+  "cv2": "4.10.0",
+  "numpy": "2.2.6",
+  "skimage": "0.24.0",
+  "main_alpha_min": 128,
+  "alpha_min_values": [
+    128,
+    64,
+    192,
+    1
+  ],
+  "primary_square_radius": 3,
+  "min_area_px2": 100,
+  "strict_iou_threshold": 0.5,
+  "case_count": 10,
+  "input_manifest": "outputs/2026-12-06_CMIG_two_groups/GitHub/repository/metadata/field_manifest.csv"
+}
